@@ -5,7 +5,7 @@
     "categoria": "Remeras",
     "precio": 18500,
     "talles": ["S", "M", "L", "XL"],
-    "imagen": "https://unsplash.com"
+    "imagen": "https://placehold.co"
   },
   {
     "id": 2,
@@ -13,7 +13,7 @@
     "categoria": "Remeras",
     "precio": 16000,
     "talles": ["S", "M", "L", "XL"],
-    "imagen": "https://unsplash.com"
+    "imagen": "https://placehold.co"
   },
   {
     "id": 3,
@@ -21,7 +21,7 @@
     "categoria": "Buzos",
     "precio": 38000,
     "talles": ["S", "M", "L", "XL"],
-    "imagen": "https://unsplash.com"
+    "imagen": "https://placehold.co"
   },
   {
     "id": 4,
@@ -29,7 +29,7 @@
     "categoria": "Buzos",
     "precio": 34500,
     "talles": ["M", "L", "XL"],
-    "imagen": "https://unsplash.com"
+    "imagen": "https://placehold.co"
   },
   {
     "id": 5,
@@ -37,7 +37,7 @@
     "categoria": "Gorras",
     "precio": 12000,
     "talles": ["Único"],
-    "imagen": "https://unsplash.com"
+    "imagen": "https://placehold.co"
   },
   {
     "id": 6,
@@ -45,6 +45,6 @@
     "categoria": "Gorras",
     "precio": 13500,
     "talles": ["Único"],
-    "imagen": "https://unsplash.com"
+    "imagen": "https://placehold.co"
   }
 ]
